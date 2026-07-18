@@ -1,0 +1,72 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.App{
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.score-row{
+  background: #fff;
+  border: none;
+  box-shadow: 0px 0px 10px #888;
+  width: 17rem;
+  /* height: 5rem; */
+  font-size: large;
+  font-weight: bold;
+  text-align: center;
+  margin: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  border-radius: 10px;
+  gap: 1vw;
+}
+
+.btn{
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  margin: 1rem;
+}
+.btn button{
+  padding: 8px 10px;
+  border-radius: 5px;
+  background: rgb(68, 68, 68);
+  border: none;
+  color: white;
+  font-size: large;
+  margin: 0px 5px;
+}
+.col{
+  width: 33%;
+  
+}
+.scoreO{
+  color: gray;
+    padding: 1px;
+
+}
+.scoreX{
+  color:rgb(197, 1, 1);
+  padding-left: 4px;
+  
+}
+.tie{
+  padding-right: 4px;
+  color: blue;
+
+}
+.border-X{
+  border-bottom: 4px solid rgb(197, 1, 1) ;
+  border-bottom-left-radius: 7px;
+}
+.border-O{
+  border-bottom: 4px solid gray ;
+
+}
